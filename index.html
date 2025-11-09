@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Machu Picchu - Das Leben der Inka | IDAF-Projekt</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="inka-symbol">☀</span>
+                <span>Machu Picchu</span>
+            </div>
+            <button class="mobile-menu-toggle" id="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Start</a></li>
+                <li><a href="#fakten" class="nav-link">Fakten</a></li>
+                <li><a href="#alltag" class="nav-link">Alltag</a></li>
+                <li><a href="#tour" class="nav-link">Virtueller Tag</a></li>
+                <li><a href="#timeline" class="nav-link">Geschichte</a></li>
+                <li><a href="#orte" class="nav-link">Orte</a></li>
+                <li><a href="#galerie" class="nav-link">Galerie</a></li>
+                <li><a href="#wissen" class="nav-link">Wissenswertes</a></li>
+                <li><a href="#quiz" class="nav-link">Quiz</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section mit Parallax -->
+    <section id="home" class="hero parallax">
+        <div class="hero-bg-image" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Machu_Picchu%2C_Peru.jpg/1920px-Machu_Picchu%2C_Peru.jpg'); background-size: cover; background-position: center; position: absolute; top: 0; left: 0; right: 0; bottom: 0; z-index: 0;"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title animate-fade-in">Machu Picchu</h1>
+            <p class="hero-subtitle animate-fade-in-delay-1">Das verborgene Leben der Inka</p>
+            <p class="hero-description animate-fade-in-delay-2">Tauche ein in den faszinierenden Alltag einer der grössten Zivilisationen der Geschichte</p>
+            <div class="hero-stats animate-fade-in-delay-3">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="1450">0</div>
+                    <div class="stat-label">Jahr der Erbauung</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="2430">0</div>
+                    <div class="stat-label">Meter Höhe</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="200">0</div>
+                    <div class="stat-label">Gebäude</div>
+                </div>
+            </div>
+            <a href="#fakten" class="cta-button animate-fade-in-delay-4">Expedition starten</a>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scrolle nach unten</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- Schnelle Fakten mit Icons -->
+    <section id="fakten" class="facts-section">
+        <div class="container">
+            <h2 class="section-title">Machu Picchu auf einen Blick</h2>
+            <div class="facts-grid">
+                <div class="fact-card card-interactive">
+                    <div class="fact-icon-large">📅</div>
+                    <h3>Erbaut</h3>
+                    <p class="fact-highlight">ca. 1450 n. Chr.</p>
+                    <p>Unter Inka-Kaiser Pachacútec</p>
+                </div>
+                <div class="fact-card card-interactive">
+                    <div class="fact-icon-large">👥</div>
+                    <h3>Bevölkerung</h3>
+                    <p class="fact-highlight">300-1.000 Menschen</p>
+                    <p>Adelige, Priester, Handwerker, Bauern</p>
+                </div>
+                <div class="fact-card card-interactive">
+                    <div class="fact-icon-large">🏔️</div>
+                    <h3>Lage</h3>
+                    <p class="fact-highlight">2.430 m ü.M.</p>
+                    <p>Zwischen Huayna Picchu und Machu Picchu Berg</p>
+                </div>
+                <div class="fact-card card-interactive">
+                    <div class="fact-icon-large">🏛️</div>
+                    <h3>Architektur</h3>
+                    <p class="fact-highlight">Über 200 Strukturen</p>
+                    <p>Tempel, Wohnhäuser, Terrassen</p>
+                </div>
+                <div class="fact-card card-interactive">
+                    <div class="fact-icon-large">🔍</div>
+                    <h3>Wiederentdeckung</h3>
+                    <p class="fact-highlight">1911</p>
+                    <p>Durch Hiram Bingham</p>
+                </div>
+                <div class="fact-card card-interactive">
+                    <div class="fact-icon-large">🌍</div>
+                    <h3>Status</h3>
+                    <p class="fact-highlight">UNESCO Welterbe</p>
+                    <p>Seit 1983</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Einführung mit grossem Bild -->
+    <section class="intro-hero">
+        <div class="container">
+            <div class="intro-hero-content">
+                <div class="intro-text">
+                    <h2 class="section-title">Die verlorene Stadt in den Wolken</h2>
+                    <p class="lead-text">Hoch oben in den peruanischen Anden, auf 2.430 Metern Höhe, liegt Machu Picchu – eine der beeindruckendsten archäologischen Stätten der Welt. Diese Stadt wurde im 15. Jahrhundert unter dem Inka-Herrscher Pachacútec erbaut und diente vermutlich als königlicher Rückzugsort und heilige Stätte.</p>
+                    <p>Über 500 Jahre blieb Machu Picchu der westlichen Welt verborgen. Die Stadt wurde nie von den spanischen Eroberern gefunden und blieb so in ihrem ursprünglichen Zustand erhalten. Doch wie lebten die Menschen hier wirklich? Was war ihr Alltag? Diese Webseite nimmt dich mit auf eine Reise in das tägliche Leben der Inka.</p>
+                </div>
+                <div class="intro-image-large">
+                    <div class="image-card">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #c9a961 0%, #8b6f47 100%);">
+                            <span style="font-size: 8rem;">🏛️</span>
+                        </div>
+                        <p class="image-caption">Machu Picchu - Die Stadt in den Wolken</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Erweiterte Alltag Section - 8 Bereiche -->
+    <section id="alltag" class="alltag-section-enhanced">
+        <div class="container">
+            <h2 class="section-title">Der Alltag in Machu Picchu</h2>
+            <p class="section-subtitle">So lebten die Menschen in der Stadt der Wolken</p>
+            
+            <div class="alltag-grid-large">
+                <!-- 1. Landwirtschaft -->
+                <div class="alltag-card-enhanced card-interactive">
+                    <div class="card-header">
+                        <div class="card-icon-huge">🌾</div>
+                        <h3>Landwirtschaft & Ernährung</h3>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-intro">Die Inka waren Meister der Terrassenlandwirtschaft. Auf den steilen Andenhängen bauten sie ausgeklügelte Terrassen (Andenes), um Mais, Quinoa, Kartoffeln und Bohnen anzubauen.</p>
+                        
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <strong>🌽 Hauptnahrung</strong>
+                                <p>Mais, Kartoffeln (über 200 Sorten!), Quinoa, Bohnen</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>🥩 Protein</strong>
+                                <p>Lamas, Alpakas, Meerschweinchen (Cuy)</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>🍺 Getränke</strong>
+                                <p>Chicha (fermentiertes Maisgetränk)</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>⏰ Arbeitszeit</strong>
+                                <p>Sonnenaufgang bis Sonnenuntergang</p>
+                            </div>
+                        </div>
+                        
+                        <div class="fun-fact">
+                            <span class="fun-fact-icon">💡</span>
+                            <p><strong>Wusstest du?</strong> Die Inka kannten über 200 verschiedene Kartoffelsorten und passten sie an verschiedene Höhenlagen an!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Handwerk & Textilien -->
+                <div class="alltag-card-enhanced card-interactive">
+                    <div class="card-header">
+                        <div class="card-icon-huge">🧵</div>
+                        <h3>Handwerk & Textilien</h3>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-intro">Die Webkunst der Inka war legendär. Frauen verbrachten einen grossen Teil ihres Tages mit dem Spinnen von Wolle und dem Weben von Stoffen.</p>
+                        
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <strong>🦙 Materialien</strong>
+                                <p>Alpaka- und Lamawolle, Baumwolle, Vikunja-Wolle</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>🎨 Farben</strong>
+                                <p>Natürliche Farbstoffe aus Pflanzen, Mineralien, Insekten</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>📐 Muster</strong>
+                                <p>Geometrische Designs mit spiritueller Bedeutung</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>💎 Wert</strong>
+                                <p>Textilien waren wertvoller als Gold!</p>
+                            </div>
+                        </div>
+                        
+                        <div class="fun-fact">
+                            <span class="fun-fact-icon">💡</span>
+                            <p><strong>Wusstest du?</strong> Feine Textilien dienten als Währung und waren das wichtigste Geschenk bei Hochzeiten und Zeremonien!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Architektur & Steinbearbeitung -->
+                <div class="alltag-card-enhanced card-interactive">
+                    <div class="card-header">
+                        <div class="card-icon-huge">🏗️</div>
+                        <h3>Baukunst & Steinbearbeitung</h3>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-intro">Die Inka bauten ohne Mörtel! Steinmetze formten massive Granitblöcke so präzise, dass keine Messerklinge zwischen die Fugen passt.</p>
+                        
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <strong>⚒️ Technik</strong>
+                                <p>Präzisionsschliff ohne Metallwerkzeuge</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>🪨 Material</strong>
+                                <p>Lokaler Granit vom Berg</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>👷 Bauzeit</strong>
+                                <p>Geschätzte 50-80 Jahre für die Gesamtanlage</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>🌊 Innovation</strong>
+                                <p>Erdbebensichere Konstruktion</p>
+                            </div>
+                        </div>
+                        
+                        <div class="fun-fact">
+                            <span class="fun-fact-icon">💡</span>
+                            <p><strong>Wusstest du?</strong> Die Steinmauern sind so flexibel gebaut, dass sie bei Erdbeben "tanzen" können, ohne einzustürzen!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Religion & Zeremonien -->
+                <div class="alltag-card-enhanced card-interactive">
+                    <div class="card-header">
+                        <div class="card-icon-huge">☀️</div>
+                        <h3>Religion & Zeremonien</h3>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-intro">Der Sonnengott Inti stand im Zentrum des Inka-Glaubens. Der Intihuatana-Stein diente als astronomische Uhr und heiliger Ort für Rituale.</p>
+                        
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <strong>🌞 Hauptgötter</strong>
+                                <p>Inti (Sonne), Mama Quilla (Mond), Pachamama (Erde)</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>🎭 Rituale</strong>
+                                <p>Opfergaben, Feste zur Sonnenwende</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>👨‍⚕️ Priester</strong>
+                                <p>Eigene Kaste mit astronomischem Wissen</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>📅 Inti Raymi</strong>
+                                <p>Grösstes Sonnenfest im Juni</p>
+                            </div>
+                        </div>
+                        
+                        <div class="fun-fact">
+                            <span class="fun-fact-icon">💡</span>
+                            <p><strong>Wusstest du?</strong> Bei der Wintersonnenwende fällt das erste Sonnenlicht durch ein Fenster direkt auf einen zeremoniellen Stein!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. Soziale Struktur -->
+                <div class="alltag-card-enhanced card-interactive">
+                    <div class="card-header">
+                        <div class="card-icon-huge">👑</div>
+                        <h3>Soziale Ordnung & Hierarchie</h3>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-intro">Die Gesellschaft war streng hierarchisch organisiert. Jeder hatte seine Rolle und Pflichten gegenüber dem Inka (Kaiser) und der Gemeinschaft.</p>
+                        
+                        <div class="hierarchy-list">
+                            <div class="hierarchy-item">
+                                <span class="hierarchy-icon">👑</span>
+                                <div>
+                                    <strong>Inka (Kaiser)</strong>
+                                    <p>Oberster Herrscher, Sohn der Sonne, absolute Macht</p>
+                                </div>
+                            </div>
+                            <div class="hierarchy-item">
+                                <span class="hierarchy-icon">⭐</span>
+                                <div>
+                                    <strong>Adel & Priester</strong>
+                                    <p>Beamte, Militärführer, religiöse Führer</p>
+                                </div>
+                            </div>
+                            <div class="hierarchy-item">
+                                <span class="hierarchy-icon">🔨</span>
+                                <div>
+                                    <strong>Handwerker & Künstler</strong>
+                                    <p>Spezialisierte Arbeiter, Weber, Steinmetze</p>
+                                </div>
+                            </div>
+                            <div class="hierarchy-item">
+                                <span class="hierarchy-icon">🌾</span>
+                                <div>
+                                    <strong>Bauern</strong>
+                                    <p>Mehrheit der Bevölkerung, Mit'a-Arbeitssystem</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="fun-fact">
+                            <span class="fun-fact-icon">💡</span>
+                            <p><strong>Wusstest du?</strong> Das Mit'a-System bedeutete, dass jeder Bürger einen Teil seiner Arbeitszeit für den Staat leisten musste!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. Wissen & Kommunikation -->
+                <div class="alltag-card-enhanced card-interactive">
+                    <div class="card-header">
+                        <div class="card-icon-huge">📚</div>
+                        <h3>Wissen & Kommunikation</h3>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-intro">Die Inka hatten keine Schrift im herkömmlichen Sinn, nutzten aber Quipus – komplexe Knotenschnüre zur Aufzeichnung von Informationen.</p>
+                        
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <strong>🪢 Quipus</strong>
+                                <p>Knotenschnüre als Informationssystem</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>🗣️ Sprache</strong>
+                                <p>Quechua (wird heute noch gesprochen)</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>🌟 Astronomie</strong>
+                                <p>Präzise Sonnen- und Mondbeobachtungen</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>🔢 Mathematik</strong>
+                                <p>Dezimalsystem und komplexe Berechnungen</p>
+                            </div>
+                        </div>
+                        
+                        <div class="fun-fact">
+                            <span class="fun-fact-icon">💡</span>
+                            <p><strong>Wusstest du?</strong> Ein Quipu-Meister konnte mit den Knoten nicht nur Zahlen, sondern möglicherweise auch Geschichten aufzeichnen!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 7. Medizin & Gesundheit -->
+                <div class="alltag-card-enhanced card-interactive">
+                    <div class="card-header">
+                        <div class="card-icon-huge">⚕️</div>
+                        <h3>Medizin & Gesundheit</h3>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-intro">Die Inka hatten fortgeschrittene medizinische Kenntnisse und nutzten über 1.400 verschiedene Heilpflanzen.</p>
+                        
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <strong>🌿 Heilpflanzen</strong>
+                                <p>Über 1.400 verschiedene Pflanzen</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>🏥 Behandlungen</strong>
+                                <p>Schädeloperationen, Knochenbrüche, Infektionen</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>🍃 Coca-Blätter</strong>
+                                <p>Gegen Höhenkrankheit und Schmerzen</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>🧘 Prävention</strong>
+                                <p>Sauberes Wasser, Hygiene, ausgewogene Ernährung</p>
+                            </div>
+                        </div>
+                        
+                        <div class="fun-fact">
+                            <span class="fun-fact-icon">💡</span>
+                            <p><strong>Wusstest du?</strong> Inka-Ärzte führten bereits Schädeloperationen durch – und viele Patienten überlebten!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 8. Handel & Wirtschaft -->
+                <div class="alltag-card-enhanced card-interactive">
+                    <div class="card-header">
+                        <div class="card-icon-huge">🏪</div>
+                        <h3>Handel & Wirtschaft</h3>
+                    </div>
+                    <div class="card-body">
+                        <p class="card-intro">Die Inka hatten kein Geld! Stattdessen funktionierten sie über ein komplexes Tausch- und Redistributionssystem.</p>
+                        
+                        <div class="info-grid">
+                            <div class="info-item">
+                                <strong>🔄 Tauschhandel</strong>
+                                <p>Waren gegen Waren, keine Münzen</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>💰 Währung</strong>
+                                <p>Textilien als wertvollstes Tauschmittel</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>🛣️ Handelswege</strong>
+                                <p>Qhapaq Ñan - 30.000 km Strassennetz</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>📦 Lagerung</strong>
+                                <p>Staatliche Vorratshäuser (Qollqa)</p>
+                            </div>
+                        </div>
+                        
+                        <div class="fun-fact">
+                            <span class="fun-fact-icon">💡</span>
+                            <p><strong>Wusstest du?</strong> Die Inka lagerten genug Nahrung für 7 Jahre Notfallversorgung!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIRTUELLER TAG - NEU! -->
+    <section id="tour" class="virtual-day-section">
+        <div class="container">
+            <h2 class="section-title">Ein Tag im Leben eines Inka</h2>
+            <p class="section-subtitle">Erlebe den Alltag in Machu Picchu Stunde für Stunde</p>
+            
+            <div class="timeline-day">
+                <div class="timeline-item" data-time="05:00">
+                    <div class="timeline-marker">
+                        <span class="time-icon">🌅</span>
+                        <span class="time-label">05:00 Uhr</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Sonnenaufgang & Gebet</h3>
+                        <p>Der Tag beginnt mit dem ersten Sonnenlicht. Die Bewohner versammeln sich am Intihuatana, um Inti, den Sonnengott, zu begrüssen. Priester führen kurze Rituale durch, während Rauch von Opfergaben in den Himmel steigt.</p>
+                        <div class="activity-tags">
+                            <span class="tag">🙏 Spirituell</span>
+                            <span class="tag">👥 Gemeinschaft</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-time="06:00">
+                    <div class="timeline-marker">
+                        <span class="time-icon">🥣</span>
+                        <span class="time-label">06:00 Uhr</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Frühstück</h3>
+                        <p>Einfache Mahlzeit aus Quinoa-Brei oder Maissuppe. Familien essen zusammen in ihren Steinhäusern. Chicha, das fermentierte Maisgetränk, wird gereicht.</p>
+                        <div class="activity-tags">
+                            <span class="tag">🍲 Ernährung</span>
+                            <span class="tag">👨‍👩‍👧‍👦 Familie</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-time="07:00">
+                    <div class="timeline-marker">
+                        <span class="time-icon">🌾</span>
+                        <span class="time-label">07:00 - 12:00 Uhr</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Feldarbeit auf den Terrassen</h3>
+                        <p>Die Bauern ziehen zu den landwirtschaftlichen Terrassen. Männer pflügen und pflanzen, Frauen jäten Unkraut. Kinder helfen beim Bewässern. Die Arbeit ist hart, aber gemeinschaftlich organisiert.</p>
+                        <div class="activity-tags">
+                            <span class="tag">🌱 Landwirtschaft</span>
+                            <span class="tag">💪 Arbeit</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-time="12:00">
+                    <div class="timeline-marker">
+                        <span class="time-icon">🍖</span>
+                        <span class="time-label">12:00 Uhr</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Mittagspause</h3>
+                        <p>Kurze Pause im Schatten. Einfaches Essen: gerösteter Mais, Kartoffeln, manchmal getrocknetes Fleisch (Charqui). Frauen bringen das Essen zu den Feldern.</p>
+                        <div class="activity-tags">
+                            <span class="tag">🥘 Essen</span>
+                            <span class="tag">☀️ Pause</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-time="13:00">
+                    <div class="timeline-marker">
+                        <span class="time-icon">🔨</span>
+                        <span class="time-label">13:00 - 17:00 Uhr</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Handwerk & Spezialisierte Arbeit</h3>
+                        <p>Nachmittags widmen sich die Menschen ihren speziellen Aufgaben: Weber arbeiten an Textilien, Steinmetze formen Blöcke, Töpfer formen Gefässe. Priester studieren die Sterne und führen Berechnungen durch.</p>
+                        <div class="activity-tags">
+                            <span class="tag">🎨 Handwerk</span>
+                            <span class="tag">🔧 Spezialisierung</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-time="18:00">
+                    <div class="timeline-marker">
+                        <span class="time-icon">🍲</span>
+                        <span class="time-label">18:00 Uhr</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Abendessen & Gemeinschaft</h3>
+                        <p>Die Hauptmahlzeit des Tages! Familien versammeln sich. Es gibt Eintopf aus Kartoffeln, Quinoa und Gemüse, manchmal Cuy (Meerschweinchen) zu besonderen Anlässen. Geschichten werden erzählt, Musik gespielt.</p>
+                        <div class="activity-tags">
+                            <span class="tag">🎵 Kultur</span>
+                            <span class="tag">👨‍👩‍👧‍👦 Zusammenhalt</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-time="20:00">
+                    <div class="timeline-marker">
+                        <span class="time-icon">🌙</span>
+                        <span class="time-label">20:00 Uhr</span>
+                    </div>
+                    <div class="timeline-content">
+                        <h3>Abendrituale & Ruhe</h3>
+                        <p>Kurzes Abendgebet zum Mond (Mama Quilla). Die Menschen bereiten sich auf die Nacht vor. In den Steinhäusern wird es still. Die Nachtschicht der Wachen beginnt.</p>
+                        <div class="activity-tags">
+                            <span class="tag">🌜 Spiritualität</span>
+                            <span class="tag">😴 Ruhe</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TIMELINE DER GESCHICHTE - NEU! -->
+    <section id="timeline" class="history-timeline-section">
+        <div class="container">
+            <h2 class="section-title">Die Geschichte von Machu Picchu</h2>
+            <p class="section-subtitle">Von der Gründung bis heute</p>
+            
+            <div class="history-timeline">
+                <div class="history-item">
+                    <div class="history-year">1438</div>
+                    <div class="history-content">
+                        <h3>🏛️ Pachacútec wird Inka-Kaiser</h3>
+                        <p>Pachacútec Inca Yupanqui übernimmt die Herrschaft und beginnt die grosse Expansion des Inka-Reiches. Er gilt als einer der grössten Herrscher der Inka-Geschichte.</p>
+                    </div>
+                </div>
+
+                <div class="history-item">
+                    <div class="history-year">~1450</div>
+                    <div class="history-content">
+                        <h3>🏗️ Baubeginn von Machu Picchu</h3>
+                        <p>Unter der Herrschaft von Pachacútec beginnt der Bau von Machu Picchu. Tausende Arbeiter werden mobilisiert, um die Stadt auf dem Berg zu errichten. Die Terrassen werden als erstes gebaut.</p>
+                    </div>
+                </div>
+
+                <div class="history-item">
+                    <div class="history-year">1470-1530</div>
+                    <div class="history-content">
+                        <h3>🌟 Blütezeit</h3>
+                        <p>Machu Picchu dient als königlicher Rückzugsort und religiöses Zentrum. Die Stadt ist voll bewohnt, Zeremonien werden abgehalten, die Terrassen sind produktiv. Es ist die goldene Zeit der Stadt.</p>
+                    </div>
+                </div>
+
+                <div class="history-item">
+                    <div class="history-year">1532</div>
+                    <div class="history-content">
+                        <h3>⚔️ Spanische Eroberung</h3>
+                        <p>Francisco Pizarro und die Spanier erobern das Inka-Reich. Der letzte Inka-Kaiser Atahualpa wird hingerichtet. Machu Picchu bleibt jedoch von den Spaniern unentdeckt!</p>
+                    </div>
+                </div>
+
+                <div class="history-item">
+                    <div class="history-year">~1540</div>
+                    <div class="history-content">
+                        <h3>🌳 Verlassen</h3>
+                        <p>Aus noch nicht vollständig geklärten Gründen wird Machu Picchu verlassen. Möglicherweise aufgrund des Zusammenbruchs des Inka-Reiches oder einer Epidemie. Die Natur beginnt, die Stadt zurückzuerobern.</p>
+                    </div>
+                </div>
+
+                <div class="history-item">
+                    <div class="history-year">1867</div>
+                    <div class="history-content">
+                        <h3>📝 Erste schriftliche Erwähnung</h3>
+                        <p>Der deutsche Geschäftsmann Augusto Berns erwähnt die Ruinen in einem Dokument. Doch die Welt nimmt noch keine Notiz davon.</p>
+                    </div>
+                </div>
+
+                <div class="history-item">
+                    <div class="history-year">1911</div>
+                    <div class="history-content">
+                        <h3>🔍 Wiederentdeckung durch Hiram Bingham</h3>
+                        <p>Der amerikanische Archäologe Hiram Bingham wird von einem lokalen Bauern zu den Ruinen geführt. Er macht Machu Picchu der westlichen Welt bekannt. Die "verlorene Stadt der Inka" wird weltberühmt.</p>
+                    </div>
+                </div>
+
+                <div class="history-item">
+                    <div class="history-year">1948-heute</div>
+                    <div class="history-content">
+                        <h3>🚂 Moderne Ära</h3>
+                        <p>Eine Strasse wird zum Fuss des Berges gebaut. Der Tourismus beginnt. 1983 wird Machu Picchu UNESCO-Weltkulturerbe. Heute besuchen über 1 Million Menschen jährlich die Ruinen.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interaktive Karte (behalten) -->
+    <section id="orte" class="map-section">
+        <div class="container">
+            <h2 class="section-title">Wichtige Orte in Machu Picchu</h2>
+            <p class="section-subtitle">Klicke auf die Markierungen, um mehr zu erfahren</p>
+            
+            <div class="interactive-map-container">
+                <div class="map-image">
+                    <div class="map-placeholder" style="position: relative;">
+                        <!-- SVG Hintergrund mit Muster -->
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" style="width: 100%; height: 600px; border-radius: 10px;">
+                            <!-- Hintergrund -->
+                            <rect fill="#e8d5b7" width="800" height="600"/>
+                            
+                            <!-- Berge im Hintergrund -->
+                            <path fill="#a67c52" d="M0 400 Q200 350 400 380 T800 400 V600 H0 Z"/>
+                            <path fill="#8b6f47" d="M0 450 Q200 420 400 440 T800 450 V600 H0 Z"/>
+                            
+                            <!-- Terrassen (Andenes) -->
+                            <rect fill="#c9a961" x="50" y="380" width="200" height="8" rx="2"/>
+                            <rect fill="#a67c52" x="50" y="400" width="220" height="8" rx="2"/>
+                            <rect fill="#c9a961" x="50" y="420" width="240" height="8" rx="2"/>
+                            <rect fill="#a67c52" x="50" y="440" width="260" height="8" rx="2"/>
+                            
+                            <rect fill="#c9a961" x="550" y="380" width="200" height="8" rx="2"/>
+                            <rect fill="#a67c52" x="530" y="400" width="220" height="8" rx="2"/>
+                            <rect fill="#c9a961" x="510" y="420" width="240" height="8" rx="2"/>
+                            <rect fill="#a67c52" x="490" y="440" width="260" height="8" rx="2"/>
+                            
+                            <!-- Gebäude/Strukturen -->
+                            <rect fill="#8b6f47" x="300" y="320" width="80" height="60" rx="3"/>
+                            <rect fill="#7a5f3a" x="310" y="330" width="20" height="25"/>
+                            <rect fill="#7a5f3a" x="350" y="330" width="20" height="25"/>
+                            <path fill="#5c4a33" d="M300 320 L340 300 L380 320 Z"/>
+                            
+                            <rect fill="#8b6f47" x="420" y="340" width="60" height="50" rx="3"/>
+                            <rect fill="#7a5f3a" x="430" y="350" width="15" height="20"/>
+                            <path fill="#5c4a33" d="M420 340 L450 325 L480 340 Z"/>
+                            
+                            <!-- Sonne -->
+                            <circle cx="700" cy="100" r="40" fill="#f4d03f" opacity="0.8"/>
+                            <circle cx="700" cy="100" r="50" fill="#f4d03f" opacity="0.3"/>
+                            
+                            <!-- Wolken -->
+                            <ellipse cx="150" cy="120" rx="30" ry="20" fill="white" opacity="0.6"/>
+                            <ellipse cx="170" cy="125" rx="25" ry="18" fill="white" opacity="0.6"/>
+                            <ellipse cx="130" cy="125" rx="25" ry="18" fill="white" opacity="0.6"/>
+                            
+                            <ellipse cx="600" cy="80" rx="35" ry="22" fill="white" opacity="0.5"/>
+                            <ellipse cx="625" cy="85" rx="30" ry="20" fill="white" opacity="0.5"/>
+                            
+                            <!-- Text -->
+                            <text x="400" y="550" font-family="Arial" font-size="20" fill="#5c4a33" text-anchor="middle" font-weight="bold">
+                        </svg>
+                    </div>
+                    
+                    <!-- Hotspots -->
+                    <div class="map-hotspot" data-location="intihuatana" style="top: 35%; left: 52%;">
+                        <div class="hotspot-marker">1</div>
+                        <div class="hotspot-label">Intihuatana</div>
+                    </div>
+                    <div class="map-hotspot" data-location="tempel" style="top: 42%; left: 65%;">
+                        <div class="hotspot-marker">2</div>
+                        <div class="hotspot-label">Sonnentempel</div>
+                    </div>
+                    <div class="map-hotspot" data-location="terrassen" style="top: 65%; left: 30%;">
+                        <div class="hotspot-marker">3</div>
+                        <div class="hotspot-label">Terrassen</div>
+                    </div>
+                    <div class="map-hotspot" data-location="wohnviertel" style="top: 48%; left: 48%;">
+                        <div class="hotspot-marker">4</div>
+                        <div class="hotspot-label">Wohnviertel</div>
+                    </div>
+                    <div class="map-hotspot" data-location="kondor" style="top: 72%; left: 58%;">
+                        <div class="hotspot-marker">5</div>
+                        <div class="hotspot-label">Kondor-Tempel</div>
+                    </div>
+                </div>
+
+                <div class="map-info">
+                    <div class="location-info" id="info-intihuatana">
+                        <h3>1. Intihuatana - Der Sonnenstein</h3>
+                        <p><strong>Bedeutung:</strong> "Ort, an dem die Sonne angebunden wird"</p>
+                        <p>Dieser heilige Stein diente als astronomische Uhr und Kalender. Bei den Sonnenwenden warf der Stein keinen Schatten. Die Inka glaubten, dass sie durch Rituale an diesem Stein die Sonne "anbinden" und ihre Rückkehr sichern konnten.</p>
+                        <p><strong>Alltag:</strong> Priester führten hier täglich astronomische Beobachtungen durch und bestimmten die Zeiten für Aussaat und Ernte.</p>
+                    </div>
+                    <div class="location-info" id="info-tempel">
+                        <h3>2. Sonnentempel (Torreón)</h3>
+                        <p><strong>Funktion:</strong> Wichtigster religiöser Ort in Machu Picchu</p>
+                        <p>Der halbkreisförmige Tempel war dem Sonnengott Inti geweiht. Bei der Wintersonnenwende fällt das erste Sonnenlicht durch ein Fenster direkt auf einen zeremoniellen Stein.</p>
+                        <p><strong>Alltag:</strong> Nur Priester und der Inka-Adel hatten Zugang. Hier wurden Opfergaben dargebracht und wichtige Zeremonien abgehalten.</p>
+                    </div>
+                    <div class="location-info" id="info-terrassen">
+                        <h3>3. Landwirtschaftliche Terrassen</h3>
+                        <p><strong>Innovation:</strong> Meisterwerk der Ingenieurskunst</p>
+                        <p>Die Andenes (Terrassen) waren nicht nur Felder, sondern ausgeklügelte Systeme mit Drainage und Mikroklima-Steuerung. Verschiedene Höhen ermöglichten den Anbau verschiedener Pflanzen.</p>
+                        <p><strong>Alltag:</strong> Bauern arbeiteten hier täglich von Sonnenaufgang bis Sonnenuntergang. Frauen, Männer und Kinder halfen bei Aussaat und Ernte. Die Arbeit war Teil des Mit'a-Systems (Gemeinschaftsarbeit).</p>
+                    </div>
+                    <div class="location-info" id="info-wohnviertel">
+                        <h3>4. Wohnviertel</h3>
+                        <p><strong>Lebensraum:</strong> Hier lebten die Bewohner von Machu Picchu</p>
+                        <p>Die Wohnhäuser waren funktional und einfach: Ein Raum mit Strohdach, Schlafplätze aus Stein, eine Feuerstelle. Fenster waren nach Osten ausgerichtet, um das Morgenlicht zu nutzen.</p>
+                        <p><strong>Alltag:</strong> Familien lebten eng zusammen. Morgens gab es einfache Mahlzeiten, dann ging jeder seiner Arbeit nach. Abends versammelte man sich zum Essen und erzählte Geschichten.</p>
+                    </div>
+                    <div class="location-info" id="info-kondor">
+                        <h3>5. Kondor-Tempel</h3>
+                        <p><strong>Symbolik:</strong> Der Kondor als heiliges Tier</p>
+                        <p>Dieser Tempel wurde in Form eines Kondors aus natürlichen Felsformationen geschaffen. Der Kondor repräsentierte die Oberwelt (Hanan Pacha) und die Verbindung zu den Göttern.</p>
+                        <p><strong>Alltag:</strong> Wahrscheinlich Ort für spezielle Rituale und möglicherweise Opferungen. Die genaue Funktion ist noch nicht vollständig geklärt.</p>
+                    </div>
+                    <div class="location-info active" id="info-default">
+                        <h3>Erkunde Machu Picchu</h3>
+                        <p>Klicke auf die nummerierten Markierungen auf der Karte, um mehr über die verschiedenen Orte und das Leben der Inka zu erfahren.</p>
+                        <p>Jeder Ort erzählt eine Geschichte über den Alltag, die Religion und die beeindruckende Kultur der Inka.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Erweiterte Galerie - 9 Bilder -->
+    <section id="galerie" class="gallery-section-enhanced">
+        <div class="container">
+            <h2 class="section-title">Impressionen aus dem Alltag</h2>
+            <p class="section-subtitle">Visuelle Eindrücke des täglichen Lebens in Machu Picchu</p>
+            
+            <div class="gallery-grid-enhanced">
+                <div class="gallery-item-enhanced">
+                    <div class="gallery-image-enhanced">
+                        <div class="image-placeholder-enhanced" style="background: linear-gradient(135deg, #c9a961 0%, #8b6f47 100%);">
+                            <span class="image-icon">🌾</span>
+                        </div>
+                    </div>
+                    <div class="gallery-caption-enhanced">
+                        <h4>Terrassenlandwirtschaft</h4>
+                        <p>Die charakteristischen Andenes von Machu Picchu ermöglichten den Anbau auf verschiedenen Höhenstufen</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item-enhanced">
+                    <div class="gallery-image-enhanced">
+                        <div class="image-placeholder-enhanced" style="background: linear-gradient(135deg, #d4a574 0%, #a67c52 100%);">
+                            <span class="image-icon">🧵</span>
+                        </div>
+                    </div>
+                    <div class="gallery-caption-enhanced">
+                        <h4>Traditionelle Webkunst</h4>
+                        <p>Frauen beim Spinnen und Weben - eine Tradition, die bis heute fortlebt</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item-enhanced">
+                    <div class="gallery-image-enhanced">
+                        <div class="image-placeholder-enhanced" style="background: linear-gradient(135deg, #f4d03f 0%, #c9a961 100%);">
+                            <span class="image-icon">☀️</span>
+                        </div>
+                    </div>
+                    <div class="gallery-caption-enhanced">
+                        <h4>Sonnentempel</h4>
+                        <p>Der heilige Tempel für Inti, den Sonnengott, bei Sonnenaufgang</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item-enhanced">
+                    <div class="gallery-image-enhanced">
+                        <div class="image-placeholder-enhanced" style="background: linear-gradient(135deg, #95a5a6 0%, #7f8c8d 100%);">
+                            <span class="image-icon">🏗️</span>
+                        </div>
+                    </div>
+                    <div class="gallery-caption-enhanced">
+                        <h4>Inka-Steinmauern</h4>
+                        <p>Perfekt gefügte Steine ohne Mörtel - ein Wunderwerk der Ingenieurskunst</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item-enhanced">
+                    <div class="gallery-image-enhanced">
+                        <div class="image-placeholder-enhanced" style="background: linear-gradient(135deg, #e8d5b7 0%, #d4a574 100%);">
+                            <span class="image-icon">🏘️</span>
+                        </div>
+                    </div>
+                    <div class="gallery-caption-enhanced">
+                        <h4>Wohnviertel</h4>
+                        <p>Einfache aber funktionale Steinhäuser der Bewohner von Machu Picchu</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item-enhanced">
+                    <div class="gallery-image-enhanced">
+                        <div class="image-placeholder-enhanced" style="background: linear-gradient(135deg, #f39c12 0%, #e67e22 100%);">
+                            <span class="image-icon">🍲</span>
+                        </div>
+                    </div>
+                    <div class="gallery-caption-enhanced">
+                        <h4>Traditionelle Küche</h4>
+                        <p>Zubereitung von Quinoa, Mais und Kartoffeln über offenen Feuerstellen</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item-enhanced">
+                    <div class="gallery-image-enhanced">
+                        <div class="image-placeholder-enhanced" style="background: linear-gradient(135deg, #27ae60 0%, #229954 100%);">
+                            <span class="image-icon">🦙</span>
+                        </div>
+                    </div>
+                    <div class="gallery-caption-enhanced">
+                        <h4>Lamas & Alpakas</h4>
+                        <p>Die wichtigsten Nutztiere der Inka - für Wolle, Transport und Fleisch</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item-enhanced">
+                    <div class="gallery-image-enhanced">
+                        <div class="image-placeholder-enhanced" style="background: linear-gradient(135deg, #3498db 0%, #2980b9 100%);">
+                            <span class="image-icon">💧</span>
+                        </div>
+                    </div>
+                    <div class="gallery-caption-enhanced">
+                        <h4>Wassersystem</h4>
+                        <p>Ausgeklügelte Kanäle und Brunnen versorgten die Stadt mit Wasser</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item-enhanced">
+                    <div class="gallery-image-enhanced">
+                        <div class="image-placeholder-enhanced" style="background: linear-gradient(135deg, #9b59b6 0%, #8e44ad 100%);">
+                            <span class="image-icon">🌄</span>
+                        </div>
+                    </div>
+                    <div class="gallery-caption-enhanced">
+                        <h4>Panorama</h4>
+                        <p>Blick über Machu Picchu mit dem Huayna Picchu Berg im Hintergrund</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WISSENSWERTES - NEU! -->
+    <section id="wissen" class="knowledge-section">
+        <div class="container">
+            <h2 class="section-title">Wissenswertes & Fakten</h2>
+            <p class="section-subtitle">Erstaunliche Details über Machu Picchu</p>
+            
+            <div class="knowledge-grid">
+                <div class="knowledge-card">
+                    <div class="knowledge-icon">🧮</div>
+                    <h3>Ohne Rad und Eisen</h3>
+                    <p>Die Inka kannten weder das Rad noch Eisen, bauten aber trotzdem eine der fortschrittlichsten Zivilisationen ihrer Zeit!</p>
+                </div>
+
+                <div class="knowledge-card">
+                    <div class="knowledge-icon">🌊</div>
+                    <h3>Perfekte Drainage</h3>
+                    <p>Machu Picchu erhält jährlich 2.000mm Regen, doch das Drainage-System funktioniert perfekt - kein Gebäude ist je überflutet!</p>
+                </div>
+
+                <div class="knowledge-card">
+                    <div class="knowledge-icon">🎯</div>
+                    <h3>Astronomische Präzision</h3>
+                    <p>Der Intihuatana-Stein zeigt die Sonnenwenden mit absoluter Genauigkeit an - ohne moderne Instrumente!</p>
+                </div>
+
+                <div class="knowledge-card">
+                    <div class="knowledge-icon">🏔️</div>
+                    <h3>Nie erobert</h3>
+                    <p>Machu Picchu wurde NIE von den Spaniern gefunden und blieb so in perfektem Zustand erhalten!</p>
+                </div>
+
+                <div class="knowledge-card">
+                    <div class="knowledge-icon">🌡️</div>
+                    <h3>Mikro-Klimazonen</h3>
+                    <p>Die Terrassen schufen verschiedene Mikroklimata, sodass Pflanzen aus unterschiedlichen Höhenlagen angebaut werden konnten!</p>
+                </div>
+
+                <div class="knowledge-card">
+                    <div class="knowledge-icon">⚡</div>
+                    <h3>Erdbebensicher</h3>
+                    <p>Die Gebäude können bei Erdbeben "tanzen" - die Steine bewegen sich, fallen aber nicht auseinander!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Section (erweitert) -->
+    <section id="quiz" class="quiz-section-enhanced">
+        <div class="container">
+            <h2 class="section-title">Teste dein Wissen</h2>
+            <p class="section-subtitle">Wie viel hast du über das Leben in Machu Picchu gelernt?</p>
+            
+            <div class="quiz-container-enhanced">
+                <div id="quiz-start" class="quiz-start">
+                    <div class="quiz-intro">
+                        <div class="quiz-icon">🏛️</div>
+                        <h3>Bist du bereit für die Herausforderung?</h3>
+                        <p>Das Quiz besteht aus 7 zufällig ausgewählten Fragen aus einem Pool von 15 Fragen über das Leben der Inka in Machu Picchu.</p>
+                        <div class="quiz-features">
+                            <div class="quiz-feature">
+                                <span class="feature-check">✓</span>
+                                <span>7 zufällige Fragen</span>
+                            </div>
+                            <div class="quiz-feature">
+                                <span class="feature-check">✓</span>
+                                <span>Sofortiges Feedback</span>
+                            </div>
+                            <div class="quiz-feature">
+                                <span class="feature-check">✓</span>
+                                <span>Detaillierte Erklärungen</span>
+                            </div>
+                            <div class="quiz-feature">
+                                <span class="feature-check">✓</span>
+                                <span>Achievements & Badges</span>
+                            </div>
+                        </div>
+                        <button id="start-quiz-btn" class="cta-button">Quiz starten 🎮</button>
+                    </div>
+                </div>
+
+                <div id="quiz-game" class="quiz-game" style="display: none;">
+                    <div class="quiz-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-fill"></div>
+                        </div>
+                        <div class="progress-text">Frage <span id="current-question">1</span> von <span id="total-questions">7</span></div>
+                    </div>
+
+                    <div class="quiz-content">
+                        <h3 id="question-text" class="question-text"></h3>
+                        <div id="answers-container" class="answers-container"></div>
+                    </div>
+
+                    <div id="feedback-container" class="feedback-container" style="display: none;">
+                        <div class="feedback-content">
+                            <div id="feedback-icon" class="feedback-icon"></div>
+                            <div id="feedback-text" class="feedback-text"></div>
+                            <div id="feedback-explanation" class="feedback-explanation"></div>
+                        </div>
+                        <button id="next-question-btn" class="cta-button">Nächste Frage →</button>
+                    </div>
+                </div>
+
+                <div id="quiz-result" class="quiz-result" style="display: none;">
+                    <div class="result-content">
+                        <div id="result-icon" class="result-icon"></div>
+                        <h3 id="result-title"></h3>
+                        <div class="result-score-display">
+                            <div class="score-circle">
+                                <span id="result-score"></span>
+                                <span class="score-label">von 7</span>
+                            </div>
+                            <div id="result-badge" class="result-badge"></div>
+                        </div>
+                        <div id="result-message" class="result-message"></div>
+                        <div class="result-actions">
+                            <button id="retry-quiz-btn" class="cta-button">Nochmal versuchen 🔄</button>
+                            <button id="back-to-start-btn" class="secondary-button">Zurück zum Anfang</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer-enhanced">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Machu Picchu</h3>
+                    <p>Eine interaktive Webseite über den Alltag der Inka</p>
+                    <div class="footer-social">
+                        <span class="social-icon">📚</span>
+                        <span class="social-icon">🌍</span>
+                        <span class="social-icon">🏛️</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Start</a></li>
+                        <li><a href="#alltag">Alltag</a></li>
+                        <li><a href="#tour">Virtueller Tag</a></li>
+                        <li><a href="#timeline">Geschichte</a></li>
+                        <li><a href="#quiz">Quiz</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Projekt Info</h4>
+                    <p><strong>Erstellt von:</strong> Edwin Alexander Paucar</p>
+                    <p><strong>Projekt:</strong> IDAF - Interdisziplinäres Arbeiten</p>
+                    <p><strong>Thema:</strong> Der Alltag in Machu Picchu</p>
+                    <p><strong>Jahr:</strong> 2025</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Ressourcen</h4>
+                    <p>Diese Webseite verwendet historische Quellen und aktuelle Forschung über die Inka-Kultur.</p>
+                    <p class="footer-note">🏛️ Alle Informationen basieren auf wissenschaftlichen Erkenntnissen</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024/2025 Edwin Alexander Paucar - IDAF-Projekt - Alle Rechte vorbehalten</p>
+                <p class="footer-scroll-top"><a href="#home">↑ Nach oben</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
